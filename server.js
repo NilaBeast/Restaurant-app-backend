@@ -16,7 +16,7 @@ const app = express();
 const allowedOrigins = [
   "http://localhost:5173",
   "http://localhost:3000",
-  "https://restaurant-app-psi-ebon.vercel.app"
+  "https://restaurant-app-1bp6.vercel.app/"
 ];
 
 app.use(
