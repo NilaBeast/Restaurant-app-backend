@@ -10,11 +10,20 @@ connectDB();
 
 const app = express();
 
-//Middleware
-app.use(cors());
+// ✅ CORS CONFIG (IMPORTANT)
+app.use(
+  cors({
+    origin: [
+      "http://localhost:5173", // Vite frontend
+      "http://localhost:5000", // if CRA frontend
+    ],
+    credentials: true,
+  })
+);
+
 app.use(express.json());
 
-//Routes
+// ✅ ROUTES
 app.use("/api/auth", userRoutes);
 app.use("/api/order", orderRoutes);
 
@@ -22,6 +31,7 @@ app.get("/", (req, res) => {
   res.send("Restaurant API Running");
 });
 
-
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+app.listen(PORT, () =>
+  console.log(`Server running on port ${PORT}`)
+);
