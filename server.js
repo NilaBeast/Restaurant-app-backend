@@ -15,7 +15,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173", // Vite frontend
-      "http://localhost:5000", // if CRA frontend
+      "https://restaurant-app-psi-ebon.vercel.app", // if CRA frontend
     ],
     credentials: true,
   })
