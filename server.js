@@ -23,7 +23,7 @@ app.use(
 );
 
 app.use(express.json());
-
+app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 // ✅ ROUTES
 app.use("/api/auth", userRoutes);
 app.use("/api/order", orderRoutes);
