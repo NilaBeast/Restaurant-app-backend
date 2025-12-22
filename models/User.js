@@ -17,7 +17,7 @@ const userSchema = new mongoose.Schema(
     // 👇 NEW FIELDS
     profileImage: {
       type: String,
-      default: "/uploads/img.png.jpg", // placeholder avatar
+      default: "", // placeholder avatar
     },
     phone: { type: String },
     address: addressSchema,
